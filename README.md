@@ -7,3 +7,12 @@ One page of links to the portals used by the Department of Computer Science, Raj
 - `assets/`: styles, RLabZ logo and font. The college logo loads from rajagiri.edu.
 
 Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves the `main` branch.
+
+## Academic calendar
+
+`calendar.html` reads `assets/calendar-data.js`. When the calendar sheet changes, download it as .xlsx and run:
+
+    pip install openpyxl
+    python tools/update_calendar.py "ACADEMIC CALENDAR 2026-27.xlsx"
+
+The script also lists day counts that repeat or skip. Commit the updated data file, and raise the `?v=` number on its script tag in `calendar.html`.

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic calendar 2026-27 | Rajagiri Department of Computer Science</title>
+<meta name="description" content="Class days, exams and holidays for every BCA, BSc, IMCA, MCA and MSc class. Pick your class to see today, the next exam and the next holiday.">
+<meta name="theme-color" content="#00625d">
+<link rel="icon" href="assets/fav.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
+<link rel="stylesheet" href="assets/site.css?v=4">
+<style>
+.lead{padding-block:52px 44px}
+[hidden]{display:none!important}
+.who{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}
+.who label{font-weight:600}
+select{font:600 18px Familjen,sans-serif;color:var(--ink);background:#fff;border:0;border-radius:10px;height:52px;padding:0 14px;max-width:100%}
+.act{font:600 17px Familjen,sans-serif;min-height:52px;padding:0 18px;border-radius:10px;border:2px solid #ffffff80;background:none;color:#fff;cursor:pointer}
+.act:hover{background:var(--lamp);border-color:var(--lamp);color:var(--ink)}
+.now{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px;margin-top:28px}
+.now div{background:var(--glass);padding:18px 20px;border-bottom:7px solid #8fbfb7;line-height:1.3}
+.now div:first-child{background:var(--lamp);color:var(--ink)}
+.now h2{font-size:17px;font-weight:500}.now b{display:block;font-size:26px;line-height:1.15;margin:6px 0}
+.pick{margin-top:26px;display:grid;gap:14px;max-width:760px}
+.pick div{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.pick b{width:62px;font-size:20px}
+.paper{background:var(--wall);min-height:40vh}.paper .in{padding-block:32px 72px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.tabs button,.mon button{font:600 17px Familjen,sans-serif;color:var(--ink);background:none;border:2px solid #7fa9a3;border-radius:10px;min-height:46px;padding:0 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--glass);border-color:var(--glass);color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:start}
+.mon{display:flex;align-items:center;gap:10px;margin-bottom:14px}.mon h2{font-size:30px;line-height:1.1;margin-right:auto}.mon button:disabled{opacity:.35;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.grid i{font-style:normal;font-weight:600;font-size:15px;color:var(--soft);padding:2px 0 4px 8px}
+.d{min-height:92px;padding:7px 8px;font-size:14px;line-height:1.2;overflow:hidden;overflow-wrap:anywhere}
+.d b{display:block;font-size:18px;margin-bottom:4px}.d.day{background:#fff}.d.day span{color:var(--soft)}
+.exam{background:var(--glass);color:#fff}.holiday{background:var(--lamp)}.event{background:#b5dbd4}
+.d.exam span,.d.event span{color:inherit}
+.d.today{outline:4px solid #d1495b;outline-offset:-1px}
+.list{display:grid}.list h3{font-size:22px;margin:26px 0 6px}.list h3:first-child{margin-top:0}
+.ev{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;padding:7px 0;border-bottom:1px solid var(--slab)}
+.ev time{font-weight:700;font-size:16px;line-height:1.2;padding:9px 10px;min-height:52px;display:grid;align-content:center}
+.ev b{display:block;line-height:1.25;font-size:18px}.ev span{color:var(--soft);font-size:15px}
+.wide{max-width:760px}
+@media(max-width:900px){.two{grid-template-columns:1fr;gap:30px}.now{grid-template-columns:1fr;gap:10px}.now div{padding:14px 16px}.now b{font-size:23px;margin:3px 0}}
+@media(max-width:620px){.d{min-height:46px;padding:0;display:grid;place-items:center}.d b{margin:0;font-size:17px}.d span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.grid i{padding:0 0 4px;text-align:center;font-size:14px}.mon h2{font-size:25px}.lead{padding-block:36px}.who .act,select{width:100%}.pick b{width:100%}.pick div{gap:8px}.pick .act{flex:1;padding:0 6px;font-size:16px;white-space:nowrap}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky">
+<header class="top in">
+  <a class="sign" href="index.html"><!-- College logo, loaded from the college website. If it cannot load, the name shows instead. --><img src="https://rajagiri.edu/images/logo.png" alt="Rajagiri College of Social Sciences (Autonomous)" width="137" height="60" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span hidden>Rajagiri College of<br>Social Sciences</span><span>Department of<br>Computer Science</span></a>
+  <nav aria-label="Main"><a href="index.html">Portals</a><a href="calendar.html" aria-current="page">Calendar</a><a href="details.html">Projects</a></nav>
+</header>
+<main id="main">
+<div class="lead in">
+  <h1>Academic calendar 2026-27</h1>
+  <div class="pick" id="pick" hidden></div>
+  <div class="who" id="who" hidden><label for="cls">Your class</label><select id="cls"></select><button class="act" id="ics" type="button">Save to my phone calendar</button></div>
+  <div class="now" id="now" hidden aria-live="polite"></div>
+</div>
+</div>
+<div class="paper" id="paper" hidden><div class="in">
+  <div class="tabs" id="tabs"><button data-v="month" type="button">Month</button><button data-v="exam" type="button">All exams</button><button data-v="holiday" type="button">All holidays</button><button data-v="event" type="button">All events</button></div>
+  <div class="two" id="month"><section><div class="mon"><h2 id="mt" aria-live="polite"></h2><button id="pv" type="button">Previous</button><button id="nx" type="button">Next</button></div><div class="grid" id="grid"></div></section><section class="list" id="mlist"></section></div>
+  <section class="list wide" id="all" hidden></section>
+</div></div>
+</main>
+<footer><div class="in">
+  <a href="https://rlabz.in"><img src="assets/rlabz-white.png" alt="RLabZ: Design, Development, Training" width="520" height="158"></a>
+  <div><p>Taken from the 2026-27 academic calendar sheet. Dates can change, so confirm exam dates with the department.</p></div>
+  <div><p>Designed by <a href="https://github.com/vishakvkumar">VV</a> and <a href="https://rlabz.in">RLabZ</a> for the Rajagiri Department of Computer Science.</p><p>College office: <a href="tel:+914842660601">+91 484 2660601</a></p><p>© 2026 RLabZ</p></div>
+</div></footer>
+<script src="assets/calendar-data.js?v=1"></script>
+<script>
+const C=window.CALENDAR,$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const parse=k=>new Date(+k.slice(0,4),+k.slice(5,7)-1,+k.slice(8));
+const key=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const add=(k,n)=>{const d=parse(k);d.setDate(d.getDate()+n);return key(d)};
+const fmt=(k,o)=>parse(k).toLocaleDateString('en-IN',o);
+const short=s=>s.replace(/ \(Subject to change\)/,'');
+const names={exam:'Exam',holiday:'Holiday',event:'Event'};
+let id='',view='month',month='';
+/* Join runs of the same entry, such as CAE 1 on four days, into one line. Only empty days may sit inside a run. */
+function runs(days){
+  const out=[],open={};
+  for(const k of Object.keys(days).sort())for(const [t,l] of days[k][1]){
+    const g=open[t+l];let ok=!!g;
+    if(g){let x=add(g.b,1),n=0;while(x<k&&ok){if(days[x]||++n>2)ok=false;x=add(x,1)}}
+    if(ok){g.b=k;g.n++}else out.push(open[t+l]={t,l,a:k,b:k,n:1});
+  }
+  return out;
+}
+const span=e=>e.a===e.b?fmt(e.a,{day:'numeric',month:'short'}):e.a.slice(0,7)===e.b.slice(0,7)?`${+e.a.slice(8)}–${fmt(e.b,{day:'numeric',month:'short'})}`:`${fmt(e.a,{day:'numeric',month:'short'})} – ${fmt(e.b,{day:'numeric',month:'short'})}`;
+const week=e=>e.a===e.b?fmt(e.a,{weekday:'long'}):`${fmt(e.a,{weekday:'short'})} to ${fmt(e.b,{weekday:'short'})}`;
+const ev=e=>`<div class="ev"><time class="${e.t}">${span(e)}</time><div><b>${esc(e.l)}</b><span>${names[e.t]}, ${week(e)}</span></div></div>`;
+const away=k=>{const n=Math.round((parse(k)-parse(key(new Date())))/864e5);return n===1?'Tomorrow':`In ${n} days`};
+function draw(){
+  const days=C.days[id],R=runs(days),t=key(new Date()),d=days[t],own=!!id;
+  $('pick').hidden=own;$('who').hidden=$('now').hidden=$('paper').hidden=!own;
+  const next=k=>R.find(e=>e.t===k&&e.a>t);
+  const title=d?(d[1].map(i=>short(i[1])).join(', ')||`Class day ${d[0]}`):(parse(t).getDay()?'Nothing listed':'Sunday');
+  const box=(h,e)=>`<div><h2>${h}</h2>${e?`<b>${esc(short(e.l))}</b>${span(e)}. ${away(e.a)}.`:'<b>None listed</b>'}</div>`;
+  $('now').innerHTML=`<div><h2>Today, ${fmt(t,{weekday:'long',day:'numeric',month:'long'})}</h2><b>${esc(title)}</b>${d&&d[0]&&d[1].length?`Class day ${d[0]}`:''}</div>${box('Next exam',next('exam'))}${box('Next holiday',next('holiday'))}`;
+  for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.v===view);
+  $('month').hidden=view!=='month';$('all').hidden=view==='month';
+  if(view==='month'){
+    const [y,m]=month.split('-').map(Number),first=new Date(y,m-1,1),n=new Date(y,m,0).getDate();
+    $('mt').textContent=first.toLocaleDateString('en-IN',{month:'long',year:'numeric'});
+    let h=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<i>${x}</i>`).join('')+'<div></div>'.repeat((first.getDay()+6)%7);
+    for(let i=1;i<=n;i++){
+      const k=`${month}-${String(i).padStart(2,'0')}`,x=days[k],it=x?x[1]:[],top=['exam','holiday','event'].find(q=>it.some(z=>z[0]===q));
+      h+=`<div class="d ${top||(x?'day':'')} ${k===t?'today':''}"${k===t?' aria-current="date"':''}><b>${i}</b><span>${esc(it.map(z=>short(z[1])).join(', ')||(x?`Day ${x[0]}`:''))}</span></div>`;
+    }
+    $('grid').innerHTML=h;
+    const L=R.filter(e=>e.a.slice(0,7)<=month&&e.b.slice(0,7)>=month);
+    $('mlist').innerHTML=L.map(ev).join('')||'<p>No exams, holidays or events are listed this month.</p>';
+    $('pv').disabled=month<=lo;$('nx').disabled=month>=hi;
+  }else{
+    let cur='';$('all').innerHTML=R.filter(e=>e.t===view).map(e=>{const m=fmt(e.a,{month:'long',year:'numeric'}),h=m!==cur?`<h3>${m}</h3>`:'';cur=m;return h+ev(e)}).join('');
+  }
+}
+const ks=Object.values(C.days).flatMap(Object.keys).sort(),lo=ks[0].slice(0,7),hi=ks[ks.length-1].slice(0,7);
+const nowM=key(new Date()).slice(0,7);month=nowM<lo?lo:nowM>hi?hi:nowM;
+const courses=[...new Set(C.classes.map(c=>c[1]))];
+$('pick').innerHTML='<p>Pick your class. This device will remember it.</p>'+courses.map(k=>`<div><b>${k}</b>${C.classes.filter(c=>c[1]===k).map(c=>`<button class="act" type="button" data-c="${c[0]}">${c[2]}</button>`).join('')}</div>`).join('');
+$('cls').innerHTML=courses.map(k=>`<optgroup label="${k}">${C.classes.filter(c=>c[1]===k).map(c=>`<option value="${c[0]}">${k}, ${c[2].toLowerCase()}</option>`).join('')}</optgroup>`).join('');
+function choose(c){id=c;$('cls').value=c;try{localStorage.setItem('class',c)}catch(e){}draw()}
+let saved='';try{saved=localStorage.getItem('class')||''}catch(e){}
+C.days[saved]?choose(saved):$('pick').hidden=false;
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){choose(b.dataset.c);$('cls').focus()}});
+$('cls').addEventListener('change',e=>choose(e.target.value));
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){view=b.dataset.v;draw()}});
+const move=n=>{const [y,m]=month.split('-').map(Number);month=key(new Date(y,m-1+n,1)).slice(0,7);draw()};
+$('pv').addEventListener('click',()=>move(-1));$('nx').addEventListener('click',()=>move(1));
+/* Calendar file that phones, Google Calendar and Outlook can open */
+$('ics').addEventListener('click',()=>{
+  const c=C.classes.find(x=>x[0]===id),z=k=>k.replaceAll('-',''),q=s=>s.replace(/([\\,;])/g,'\\$1');
+  const stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
+  const body=runs(C.days[id]).map((e,i)=>['BEGIN:VEVENT',`UID:${id}-${z(e.a)}-${i}@rajagiri-quickaccess`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${z(e.a)}`,`DTEND;VALUE=DATE:${z(add(e.b,1))}`,`SUMMARY:${q(e.l)}`,'TRANSP:TRANSPARENT','END:VEVENT'].join('\r\n')).join('\r\n');
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([`BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//RLabZ//Quick Access//EN\r\nX-WR-CALNAME:${c[1]} ${c[2]} 2026-27\r\n${body}\r\nEND:VCALENDAR\r\n`],{type:'text/calendar'}));
+  a.download=`${c[1]}-${c[2].replace(' ','-')}-2026-27.ics`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+});
+</script>
+</body>
+</html>
