@@ -20,5 +20,5 @@ footer .in{display:grid;grid-template-columns:270px 1fr 1fr;gap:28px 64px;align-
 footer img{width:240px;max-width:100%;height:auto;display:block}
 footer p+p{margin-top:10px}
 @media(max-width:900px){footer .in{grid-template-columns:1fr}}
-@media(max-width:620px){.top{display:block}.sign{gap:12px;padding:12px 14px;font-size:15px}.sign img{width:114px;height:50px}nav{padding-top:8px;margin-left:-14px}}
+@media(max-width:620px){.top{display:block}.sign{gap:12px;padding:12px 14px;font-size:15px}.sign img{width:114px;height:50px}nav{padding-top:8px;margin-left:-9px}nav a{padding-inline:9px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

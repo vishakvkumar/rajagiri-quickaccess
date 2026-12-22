@@ -4,6 +4,7 @@ One page of links to the portals used by the Department of Computer Science, Raj
 
 - `index.html`: portal directory. To add or change a portal, edit the `floors` list near the end of the file.
 - `details.html`: RLabZ projects, read live from the project sheet.
+- `documents.html`: links into the department Google Site, which needs a college sign-in. Never add direct Drive links, since this repository is public.
 - `assets/`: styles, RLabZ logo and font. The college logo loads from rajagiri.edu.
 
 Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves the `main` branch.

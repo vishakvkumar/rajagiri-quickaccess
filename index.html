@@ -9,7 +9,7 @@
 <link rel="icon" href="assets/fav.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 <style>
 .scene{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);gap:64px;position:relative;z-index:1}
 .ask{padding:72px 0 220px;align-self:start;position:sticky;top:0}
@@ -53,7 +53,7 @@ label{display:block;font-weight:600;margin-bottom:8px}
 <div class="sky">
 <header class="top in">
   <a class="sign" href="index.html"><!-- College logo, loaded from the college website. If it cannot load, the name shows instead. --><img src="https://rajagiri.edu/images/logo.png" alt="Rajagiri College of Social Sciences (Autonomous)" width="137" height="60" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span hidden>Rajagiri College of<br>Social Sciences</span><span>Department of<br>Computer Science</span></a>
-  <nav aria-label="Main"><a href="index.html" aria-current="page">Portals</a><a href="calendar.html">Calendar</a><a href="details.html">Projects</a></nav>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Portals</a><a href="calendar.html">Calendar</a><a href="documents.html">Documents</a><a href="details.html">Projects</a></nav>
 </header>
 <svg class="trees" viewBox="0 0 1400 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#004a46"><path d="M40 200V125.0" stroke="#00302e" stroke-width="7"/><ellipse cx="40" cy="97.99999999999999" rx="44" ry="63.0"/><path d="M120 200V147.5" stroke="#00302e" stroke-width="7"/><ellipse cx="120" cy="128.6" rx="34" ry="44.1"/><path d="M205 200V115.0" stroke="#00302e" stroke-width="7"/><ellipse cx="205" cy="84.39999999999999" rx="48" ry="71.39999999999999"/><path d="M300 200V152.5" stroke="#00302e" stroke-width="7"/><ellipse cx="300" cy="135.39999999999998" rx="32" ry="39.9"/><path d="M390 200V135.0" stroke="#00302e" stroke-width="7"/><ellipse cx="390" cy="111.6" rx="40" ry="54.6"/><path d="M480 200V157.5" stroke="#00302e" stroke-width="7"/><ellipse cx="480" cy="142.2" rx="30" ry="35.699999999999996"/><path d="M1290 200V125.0" stroke="#00302e" stroke-width="7"/><ellipse cx="1290" cy="97.99999999999999" rx="42" ry="63.0"/><path d="M1365 200V145.0" stroke="#00302e" stroke-width="7"/><ellipse cx="1365" cy="125.19999999999999" rx="36" ry="46.199999999999996"/></g></svg>
 <main id="main" class="scene in">
@@ -80,7 +80,7 @@ label{display:block;font-weight:600;margin-bottom:8px}
 </div>
 <footer><div class="in">
   <a href="https://rlabz.in"><img src="assets/rlabz-white.png" alt="RLabZ: Design, Development, Training" width="520" height="158"></a>
-  <div><p>This page only holds links and never asks for a password. Sign in on the portal itself, at an address ending in rajagiri.edu. Department Documents opens on Google Sites.</p></div>
+  <div><p>This page only holds links and never asks for a password. Sign in on the portal itself, at an address ending in rajagiri.edu. Department files open on Google Sites with your college account.</p></div>
   <div><p>Designed by <a href="https://github.com/vishakvkumar">VV</a> and <a href="https://rlabz.in">RLabZ</a> for the Rajagiri Department of Computer Science.</p><p>College office: <a href="tel:+914842660601">+91 484 2660601</a></p><p>© 2026 RLabZ</p></div>
 </div></footer>
 <script>
@@ -97,13 +97,13 @@ const floors=[
  ['College','Records, notices and forms',[
   ['Fedena','Student records and fees','https://fedena.rajagiri.edu/','card','payment pay fee'],
   ['Campus Connect','Notices and campus network','http://connect.rajagiri.edu/','signal','wifi internet news'],
-  ['Department Documents','Forms, circulars and files','https://sites.google.com/rajagiri.edu/computer-science-department/home','folder','download form'],
+  ['Department Documents','Timetables, plans and reports','documents.html','folder','download form circular time table semester course syllabus files'],
   ['College Site','Official Rajagiri website','https://rajagiri.edu','gate','rcss home admissions']]],
  ['RLabZ','The innovation and research lab',[
   ['RLabZ','Innovation and research lab','https://rlabz.in/','bulb','design development training'],
   ['RLabZ Projects','Projects built at the lab','details.html','blocks','apps work']]]
 ];
-const tries=['Exams','Fees','Attendance','Assignments','Forms'];
+const tries=['Exams','Fees','Attendance','Assignments','Timetable'];
 const icons={
  cal:'<path d="M5 10h38v33H5zM5 20h38M15 4v10M33 4v10M14 28h5M29 28h5M14 36h5"/>',
  book:'<path d="M24 12c-5-4-12-5-19-4v28c7-1 14 0 19 4 5-4 12-5 19-4V8c-7-1-14 0-19 4zM24 12v28"/>',
