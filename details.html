@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RLabZ projects | Rajagiri Department of Computer Science</title>
+<meta name="description" content="Projects built at RLabZ for the Rajagiri Department of Computer Science.">
+<meta name="theme-color" content="#017723">
+<link rel="icon" href="assets/fav.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.lead{background:var(--green);color:#fff}.lead .in{padding-block:52px}
+h1{font-size:clamp(36px,4.8vw,54px);line-height:1.05;letter-spacing:-.02em}.lead p{margin-top:14px;font-size:19px}
+main{min-height:60vh}#list{padding-block:48px 72px}
+details{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:1.6fr 1fr 1fr 130px;gap:18px;align-items:center;min-height:68px;padding:12px 14px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}summary:hover{background:var(--tint)}
+summary b{font-size:19px;font-weight:600}summary span{color:var(--soft)}
+.st{justify-self:end;font-weight:600;color:#7a4700!important}.st.ok{color:var(--green)!important}
+.body{padding:6px 14px 30px;max-width:78ch}.body dl{display:grid;grid-template-columns:130px 1fr;gap:6px 18px;margin:16px 0}.body dt{color:var(--soft)}.body dd{margin:0;overflow-wrap:anywhere}
+.body a{color:var(--green);font-weight:600}.msg{font-size:19px}
+@media(max-width:700px){summary{grid-template-columns:1fr auto;gap:2px 14px}summary b,summary span:not(.st){grid-column:1}.st{grid-column:2;grid-row:1}.body dl{grid-template-columns:1fr;gap:0}.body dd{margin-bottom:8px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar"><div class="in"><span id="now">Rajagiri College of Social Sciences (Autonomous)</span><a href="https://rajagiri.edu">Visit rajagiri.edu</a></div></div>
+<header class="top"><div class="in">
+  <a class="id" href="index.html">
+    <!-- College logo, loaded from the college website. If it cannot load, the name shows instead. -->
+    <img src="https://rajagiri.edu/images/logo.png" alt="Rajagiri College of Social Sciences (Autonomous)" width="137" height="60" onerror="this.hidden=true;this.style.display='none';this.nextElementSibling.hidden=false">
+    <span class="alt" hidden>Rajagiri College of Social Sciences</span>
+    <span class="dept">Department of<br>Computer Science</span>
+  </a>
+  <nav aria-label="Main"><a href="index.html">Portals</a><a href="details.html" aria-current="page">RLabZ projects</a></nav>
+</div></header>
+<main id="main">
+<section class="lead"><div class="in"><h1>RLabZ projects</h1><p>Built at the lab. Select a project to see its team and details.</p></div></section>
+<div class="in" id="list" aria-live="polite"><p class="msg">Loading projects…</p></div>
+</main>
+<footer>
+<div class="in">
+  <a href="https://rlabz.in"><img src="assets/rlabz-white.png" alt="RLabZ: Design, Development, Training" width="520" height="158"></a>
+  <div><p>Quick Access is made for the Rajagiri Department of Computer Science by RLabZ, the innovation and research lab, and <a href="https://www.linkedin.com/in/ajay-antony-joseph-a37404100/">AJ13</a>.</p>
+  <p>College office: <a href="tel:+914842660601">+91 484 2660601</a></p></div>
+</div>
+<div class="legal"><div class="in"><span>© 2026 RLabZ</span><a href="https://rlabzteam.github.io/quickaccess/admin.html">Manage projects</a></div></div>
+</footer>
+<script>
+const list=document.getElementById('list');
+/* Sheet values are escaped so nothing typed in the sheet can run as code on this page. */
+const esc=s=>String(s??'').trim().replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const line=(k,v)=>v&&String(v).trim()?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
+fetch('https://sheetdb.io/api/v1/bgnhxcleqnsyj').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{
+  d=d.filter(p=>p.project_name&&p.project_name.trim());
+  list.innerHTML=d.map(p=>`<details><summary><b>${esc(p.project_name)}</b><span>${esc(p.type)}</span><span>${esc(p.team)}</span><span class="st ${p.status==='Deployed'?'ok':''}">${esc(p.status)}</span></summary><div class="body"><p>${esc(p.description)}</p><dl>${line('Faculty',p.faculty)}${line('Launched',p.launched)}${line('Updated by',p.updated_by)}${line('Updated',p.updated_at)}</dl>${/^https?:\/\//i.test((p.website||'').trim())?`<a href="${esc(p.website)}" target="_blank" rel="noopener">Visit project</a>`:''}</div></details>`).join('')||'<p class="msg">No projects are listed yet.</p>';
+}).catch(()=>{list.innerHTML='<p class="msg">The project list did not load. Check your connection and refresh the page.</p>'});
+const now=document.getElementById('now'),tick=()=>now.textContent=new Date().toLocaleString('en-IN',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'});tick();setInterval(tick,15000);
+</script>
+</body>
+</html>

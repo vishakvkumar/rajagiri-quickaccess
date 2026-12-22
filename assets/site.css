@@ -1,0 +1,32 @@
+/* Rajagiri palette, taken from rajagiri.edu */
+:root{--green:#017723;--deep:#00431a;--orange:#ffa100;--tint:#edf6ee;--ink:#15241a;--soft:#4b5c50;--line:#cfdcd1}
+@font-face{font-family:Figtree;src:url(figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}ul{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.in{width:min(1200px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:8px;background:#fff;padding:10px 16px;z-index:9}
+.bar{background:var(--green);color:#fff;border-bottom:4px solid var(--orange);font-size:15px}
+.bar .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;padding-block:7px}
+.bar a{text-underline-offset:3px}
+.top .in{display:flex;align-items:center;gap:20px;padding-block:14px}
+.id{display:flex;align-items:center;gap:18px;text-decoration:none}
+.id img{display:block;width:137px;height:60px;flex:none}
+.id .alt{font-weight:700;color:var(--green);line-height:1.2;max-width:12em}
+.id .dept{border-left:1px solid var(--line);padding-left:18px;font-weight:600;line-height:1.3}
+nav{margin-left:auto;display:flex;gap:4px}
+nav a{padding:11px 14px;text-decoration:none;font-weight:600;white-space:nowrap}
+nav a:hover,nav a[aria-current]{color:var(--green);box-shadow:inset 0 -3px var(--orange)}
+footer{background:var(--deep);color:#fff}
+footer .in{display:grid;grid-template-columns:1fr 1.3fr;gap:32px 72px;align-items:center;padding-block:52px 44px}
+footer img{width:min(270px,100%);height:auto;display:block}
+footer p+p{margin-top:12px}footer p{max-width:60ch}
+.legal{border-top:1px solid #ffffff33;font-size:15px}
+.legal .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;padding-block:18px}
+@media(max-width:760px){
+ .id .alt{font-size:15px;max-width:9em}.id .dept{padding-left:12px!important}.top .in{flex-wrap:wrap;gap:6px 20px;padding-bottom:0}nav{margin-left:-14px;width:100%}.id .dept{font-size:15px;white-space:nowrap;padding-left:14px}.id{gap:14px}.id img{width:114px;height:50px}
+ footer .in{grid-template-columns:1fr}.legal .in{display:block}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
