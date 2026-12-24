@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documents | Rajagiri Department of Computer Science</title>
+<meta name="description" content="Timetables, semester plans and reports of the Rajagiri Department of Computer Science.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/fav.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
+<link rel="stylesheet" href="assets/site.css?v=1">
+<style>
+.f label{display:block;font-weight:500;margin-bottom:6px}.f input{width:min(460px,100%)}
+section{margin-top:44px}section h2{margin-bottom:6px;font-size:20px}td:first-child{width:38%}td a{font-weight:600;color:var(--teal);text-underline-offset:3px}
+@media(max-width:560px){td:first-child{width:52%}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+  <a class="id" href="index.html"><!-- College logo, loaded from the college website --><img src="https://rajagiri.edu/images/logo.png" alt="Rajagiri College of Social Sciences" width="105" height="46" onerror="this.hidden=true"><span>Department of<br>Computer Science</span></a>
+  <nav id="menu" aria-label="Main"><a href="index.html#programmes">Programmes</a><a href="index.html#portals">Portals</a><a href="calendar.html">Calendar</a><a href="documents.html" aria-current="page">Documents</a><a href="people.html">People</a><a href="details.html">RLabZ</a></nav>
+  <button class="ib" id="sb" type="button" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16 16l5 5M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z"/></svg></button>
+  <button class="ib" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+</div></header>
+<div class="head"><div class="in"><h1>Documents</h1><p>Timetables, semester plans and reports. They open on the department site with your rajagiri.edu account.</p></div></div>
+<main id="main" class="in">
+<div class="f"><label for="q">Find a document</label><input id="q" type="search" autocomplete="off" placeholder="BCA 2nd year, timetable, report"></div><div id="list"></div><p id="none" role="status" hidden style="margin-top:28px">No document matches. Try another word.</p>
+</main>
+<footer class="dark"><div class="in">
+  <div class="fg">
+    <div><img src="assets/rlabz-white.png" alt="RLabZ" width="520" height="158"><p>Built by <a href="https://rlabz.in"><u>RLabZ</u></a> for the Department of Computer Science,<br>Rajagiri College of Social Sciences (Autonomous).</p></div>
+    <div><h3>Explore</h3><a href="index.html#programmes">Programmes</a><a href="index.html#portals">Portals</a><a href="calendar.html">Calendar</a><a href="documents.html">Documents</a><a href="people.html">People</a><a href="details.html">RLabZ</a></div>
+    <div><h3>Portals</h3><a href="https://lms.rajagiri.edu/login/index.php">Moodle LMS</a><a href="https://raise.rajagiri.edu/">Answer Sheet Portal</a><a href="https://fedena.rajagiri.edu/">Fedena</a><a href="https://mypunch.rajagiri.edu/login_page/?next=/">MyPunch</a><a href="https://odtracker.rajagiri.edu/">OD Tracker</a></div>
+    <div><h3>Visit</h3><p>Rajagiri P.O., Kalamassery,<br>Cochin 683104, Kerala, India</p><p style="margin-top:12px"><a href="tel:+914842911111">+91 484 2911111</a><br><a href="mailto:admin@rajagiri.edu">admin@rajagiri.edu</a></p></div>
+  </div>
+  <div class="legal"><span>Designed by <a href="https://github.com/vishakvkumar">VV</a> and <a href="https://rlabz.in">RLabZ</a></span><a href="https://rajagiri.edu">rajagiri.edu</a></div>
+</div></footer>
+<dialog id="find" aria-label="Search"><div class="sf"><input id="sq" type="search" autocomplete="off" placeholder="Search portals, documents, people" aria-label="Search portals, documents, people"><button class="ib" id="sc" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><div id="sr"></div></dialog>
+<script src="assets/links.js?v=1"></script><script src="assets/people.js?v=1"></script><script src="assets/site.js?v=1"></script>
+<script>
+const $=i=>document.getElementById(i);
+$('list').innerHTML=DOCS.map(([g,v])=>`<section><h2>${g}</h2><table><tbody>${v.map(d=>`<tr data-s="${(g+' '+d[0]+' '+d[1]).toLowerCase()}"><td><a ${attr(docUrl(d))}>${d[0]}</a></td><td class="mu">${d[1]}</td></tr>`).join('')}</tbody></table></section>`).join('');
+$('q').addEventListener('input',()=>{const w=$('q').value.toLowerCase().replace('time table','timetable').split(/\s+/).filter(Boolean);let n=0;
+  for(const s of document.querySelectorAll('section')){let k=0;for(const r of s.querySelectorAll('tr')){r.hidden=!w.every(x=>r.dataset.s.includes(x));if(!r.hidden)k++}s.hidden=!k;n+=k}$('none').hidden=n>0});
+</script>
+</body>
+</html>

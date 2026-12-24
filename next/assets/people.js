@@ -1,0 +1,26 @@
+/* Department faculty, as listed on rajagiri.edu. Name, role, page name on rajagiri.edu */
+window.PEOPLE=[
+['Dr. Bindiya M. Varghese','Professor and Dean of Sciences','dr-bindiya-m-varghese'],
+['Dr. Shiju Thomas M. Y.','Associate Professor and Head of Department, UG programmes','dr-shiju-thomas-m-y'],
+['Dr. Sunu Mary Abraham','Assistant Professor and Head, PG programmes','dr-sunu-mary-abraham'],
+['Dr. Jaya Vijayan','Assistant Professor and Associate Dean, Student Affairs','dr-jaya-vijayan'],
+['Dr. Ann Baby','Associate Professor','dr-ann-baby'],
+['Dr. Sabeen Govind P. V.','Associate Professor','dr-sabeen-govind-p-v'],
+['Dr. Keerthy A. S.','Assistant Professor','dr-keerthy-a-s'],
+['Dr. Shoby Sunny','Assistant Professor','dr-shoby-sunny'],
+['Diljith K. Benny','Assistant Professor','diljith-k-benny'],
+['Neethu Narayanan','Assistant Professor','neethu-narayanan'],
+['Priyanka E. Thambi','Assistant Professor','priyanka-e-thambi'],
+['Sunu Fathima T. H.','Assistant Professor','sunu-fathima-t-h'],
+['Ann Rija Paul','Assistant Professor','ann-rija-paul'],
+['Ajay Antony Joseph','Assistant Professor','ajay-antony-joseph'],
+['Vivek M. V.','Assistant Professor','vivek-m-v'],
+['Nidhin R.','Assistant Professor','nidhin-r'],
+['Raji S. Pillai','Assistant Professor','raji-s-pillai'],
+['Vishak Vijayakumar','Assistant Professor','vishak-vijayakumar'],
+['Aadarsh R. Warrier','Teaching Assistant','aadarsh-r-warrier'],
+['Ajay Das M.','Teaching Assistant','ajay-das-m'],
+['Gracen K. Shaji','Teaching Assistant','gracen-k-shaji'],
+['Jobin Jaison K.','Teaching Assistant','jobin-jaison-k'],
+['Lakshmi Jayaraj','Teaching Assistant','lakshmi-jayaraj']
+].map(p=>[p[0],p[1],'https://rajagiri.edu/faculty-profile-details/'+p[2]]);
