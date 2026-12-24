@@ -3,140 +3,58 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quick Access | Rajagiri Department of Computer Science</title>
-<meta name="description" content="Every Rajagiri portal the Department of Computer Science uses, on one page: Moodle, Fedena, MyPunch, OD Tracker, RAISE and more.">
-<meta name="theme-color" content="#00625d">
+<title>Rajagiri Department of Computer Science</title>
+<meta name="description" content="Portals, academic dates and documents for students and staff of the Department of Computer Science, Rajagiri College of Social Sciences.">
+<meta name="theme-color" content="#003f3c">
 <link rel="icon" href="assets/fav.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
-<link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/site.css?v=6">
 <style>
-.scene{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1fr);gap:64px;position:relative;z-index:1}
-.ask{padding:72px 0 220px;align-self:start;position:sticky;top:0}
-.ask>p{font-size:19px;margin:20px 0 30px;max-width:30em}
-label{display:block;font-weight:600;margin-bottom:8px}
-#q{width:100%;height:62px;border:0;border-radius:10px;padding:0 20px;font:500 19px Familjen,sans-serif;color:var(--ink);background:#fff}
-#q::placeholder{color:#58716f}
-#say{min-height:1.5em;margin-top:10px;font-weight:500}
-.try{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.try button{font:600 16px Familjen,sans-serif;color:#fff;background:none;border:2px solid #ffffff80;border-radius:10px;min-height:44px;padding:0 15px;cursor:pointer}
-.try button:hover,.try button[aria-pressed=true]{background:var(--lamp);border-color:var(--lamp);color:var(--ink)}
-.trees{position:absolute;left:0;bottom:0;width:100%;height:200px}
-/* The building */
-.house{color:var(--ink);padding-top:26px;align-self:end}
-.tower{display:block;width:170px;margin:0 auto}
-.roof{height:16px;background:var(--slab);margin-inline:-14px}
-.wall{background:var(--wall);padding:0 22px}
-.floor{padding:16px 0 20px;border-bottom:10px solid var(--slab);margin-inline:-22px;padding-inline:22px}
-.floor:last-child{border:0;padding-bottom:0}
-.floor h2{font-size:20px;line-height:1.2;margin-bottom:12px}.floor h2 span{font-weight:400;color:var(--soft);font-size:17px;margin-left:8px}
-.rooms{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px}
-.room{display:flex;flex-direction:column;min-height:158px;padding:14px;background:var(--glass);color:#fff;text-decoration:none;border-bottom:7px solid #8fbfb7;line-height:1.25;transition:background .18s,color .18s,opacity .18s}
-.room svg{width:44px;height:44px;color:var(--lamp);margin-bottom:auto}
-.room b{font-size:19px;font-weight:700;margin-top:14px}.room span{font-size:15px;margin-top:4px}
-.room em{font-style:normal;font-weight:700;font-size:14px;background:var(--lamp);color:var(--ink);padding:3px 8px;position:absolute;right:0;top:0}
-.room{position:relative}
-.room:hover,.room:focus-visible,.room.hit{background:var(--lamp);color:var(--ink)}
-.room:hover svg,.room:focus-visible svg,.room.hit svg{color:var(--ink)}
-.room.dim{opacity:.28}.room.dim:hover,.room.dim:focus-visible{opacity:1}
-.floor:last-child .room{border-radius:16px 16px 0 0;border-bottom:0;min-height:172px}
-@media(max-width:980px){
- .scene{grid-template-columns:1fr;gap:8px}.ask{position:static;padding:44px 0 12px}
- .trees{display:none}.room.dim{display:none}.floor.none{display:none}.scene:has(.hit) .tower{display:none}.scene:has(.hit) .house{padding-top:0;align-self:start}}
-@media(max-width:620px){
- .wall{padding-inline:14px}.floor{margin-inline:-14px;padding-inline:14px}.roof{margin-inline:-8px}
- .rooms{grid-template-columns:1fr 1fr;gap:10px}.room:last-child:nth-child(odd){grid-column:1/-1}.room{min-height:150px;padding:12px}.room b{font-size:18px}.floor h2 span{display:block;margin:0}}
+.head .in{display:grid;grid-template-columns:1fr 460px;gap:28px 64px;align-items:end;padding-block:52px}
+.find{position:relative}.find label{display:block;font-weight:500;margin-bottom:7px}.find input{width:100%;height:54px;font-size:17px}
+#res{position:absolute;z-index:5;left:0;right:0;top:100%;margin-top:4px;background:#fff;color:var(--ink);border:1px solid #9fb0ad;border-radius:4px;max-height:360px;overflow:auto}
+#res a,#res p{display:block;padding:10px 14px;text-decoration:none;border-bottom:1px solid var(--line);color:var(--ink);font-size:16px;margin:0}#res a:hover,#res a:focus{background:var(--pale)}#res b{font-weight:600}#res span{display:block;color:var(--soft);font-size:14px}
+.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;margin-top:18px}
+.pg h3{font-size:16px;font-weight:500;color:var(--teal);padding-bottom:9px;border-bottom:1px solid var(--ink)}
+.pg a{display:block;text-decoration:none;padding:13px 0;border-bottom:1px solid var(--line)}.pg b{display:block;font-weight:600;font-size:17px}.pg span{color:var(--soft);font-size:15px}.pg a:hover b{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.soon{margin-top:56px}.bar{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;justify-content:space-between;margin-bottom:8px}.bar a{color:var(--teal);font-weight:500;text-underline-offset:3px}
+.soon td:first-child{width:210px}.soon td:nth-child(2){width:300px}
+@media(max-width:1000px){.head .in{grid-template-columns:1fr;padding-block:36px}.find{max-width:560px}.pg{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pg{grid-template-columns:1fr;gap:26px}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="sky">
 <header class="top in">
-  <a class="sign" href="index.html"><!-- College logo, loaded from the college website. If it cannot load, the name shows instead. --><img src="https://rajagiri.edu/images/logo.png" alt="Rajagiri College of Social Sciences (Autonomous)" width="137" height="60" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span hidden>Rajagiri College of<br>Social Sciences</span><span>Department of<br>Computer Science</span></a>
-  <nav aria-label="Main"><a href="index.html" aria-current="page">Portals</a><a href="calendar.html">Calendar</a><a href="documents.html">Documents</a><a href="details.html">Projects</a></nav>
+  <a class="id" href="index.html"><!-- College logo, loaded from the college website --><img src="https://rajagiri.edu/images/logo.png" alt="" width="137" height="60" onerror="this.hidden=true"><div><b>Department of Computer Science</b><span>Rajagiri College of Social Sciences (Autonomous)</span></div></a>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="calendar.html">Calendar</a><a href="documents.html">Documents</a><a href="details.html">Projects</a></nav>
 </header>
-<svg class="trees" viewBox="0 0 1400 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="#004a46"><path d="M40 200V125.0" stroke="#00302e" stroke-width="7"/><ellipse cx="40" cy="97.99999999999999" rx="44" ry="63.0"/><path d="M120 200V147.5" stroke="#00302e" stroke-width="7"/><ellipse cx="120" cy="128.6" rx="34" ry="44.1"/><path d="M205 200V115.0" stroke="#00302e" stroke-width="7"/><ellipse cx="205" cy="84.39999999999999" rx="48" ry="71.39999999999999"/><path d="M300 200V152.5" stroke="#00302e" stroke-width="7"/><ellipse cx="300" cy="135.39999999999998" rx="32" ry="39.9"/><path d="M390 200V135.0" stroke="#00302e" stroke-width="7"/><ellipse cx="390" cy="111.6" rx="40" ry="54.6"/><path d="M480 200V157.5" stroke="#00302e" stroke-width="7"/><ellipse cx="480" cy="142.2" rx="30" ry="35.699999999999996"/><path d="M1290 200V125.0" stroke="#00302e" stroke-width="7"/><ellipse cx="1290" cy="97.99999999999999" rx="42" ry="63.0"/><path d="M1365 200V145.0" stroke="#00302e" stroke-width="7"/><ellipse cx="1365" cy="125.19999999999999" rx="36" ry="46.199999999999996"/></g></svg>
-<main id="main" class="scene in">
-  <section class="ask">
-    <h1>Every Rajagiri portal, under one roof</h1>
-    <p>Each window opens a college system or page. Type what you need and its window lights up.</p>
-    <label for="q">What do you need?</label>
-    <input id="q" type="search" autocomplete="off" placeholder="Fees, attendance, Moodle">
-    <div class="try" id="try"></div>
-    <p id="say" role="status"></p>
-  </section>
-  <section class="house" aria-label="All portals">
-    <svg class="tower" viewBox="0 0 170 176" aria-hidden="true">
-      <path d="M85 0v34" stroke="#c4dfda" stroke-width="4"/><path d="M87 3h30l-8 9 8 9H87z" fill="#ffc247"/>
-      <path d="M12 78 85 30l73 48z" fill="#c4dfda"/><path d="M24 78h122v98H24z" fill="#eef7f5"/>
-      <circle cx="85" cy="126" r="37" fill="#fff" stroke="#0a4643" stroke-width="5"/>
-      <path d="M85 95v7M85 150v7M54 126h7M109 126h7" stroke="#0a4643" stroke-width="3"/>
-      <path id="hh" d="M85 126v-17" stroke="#0a4643" stroke-width="5" stroke-linecap="round"/><path id="mh" d="M85 126v-26" stroke="#0a4643" stroke-width="3" stroke-linecap="round"/><circle cx="85" cy="126" r="4" fill="#0a4643"/>
-    </svg>
-    <div class="roof"></div>
-    <div class="wall" id="wall"></div>
-  </section>
+<div class="head"><div class="in"><div><h1>Portals, dates and documents</h1><p>For students and staff of the Department of Computer Science.</p></div><div class="find"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="Fees, attendance, BCA 2nd year plan"><div id="res" hidden></div></div></div></div>
+<main id="main" class="in">
+<h2>Portals</h2>
+<div class="pg" id="pg"></div>
+<section class="soon"><div class="bar"><h2>Next exams and holidays</h2><a href="calendar.html">Compare all classes</a></div><table class="st"><thead><tr><th>Date</th><th>What</th><th>Who</th></tr></thead><tbody id="soon"></tbody></table></section>
 </main>
-</div>
 <footer><div class="in">
-  <a href="https://rlabz.in"><img src="assets/rlabz-white.png" alt="RLabZ: Design, Development, Training" width="520" height="158"></a>
-  <div><p>This page only holds links and never asks for a password. Sign in on the portal itself, at an address ending in rajagiri.edu. Department files open on Google Sites with your college account.</p></div>
-  <div><p>Designed by <a href="https://github.com/vishakvkumar">VV</a> and <a href="https://rlabz.in">RLabZ</a> for the Rajagiri Department of Computer Science.</p><p>College office: <a href="tel:+914842660601">+91 484 2660601</a></p><p>© 2026 RLabZ</p></div>
+  <div class="by"><a href="https://rlabz.in"><img src="assets/rlabz-navy.png" alt="RLabZ" width="520" height="158"></a><p>Built by <a href="https://rlabz.in">RLabZ</a> for the Department of Computer Science.<br>Designed by <a href="https://github.com/vishakvkumar">VV</a>.</p></div>
+  <p>College office <a href="tel:+914842660601">+91 484 2660601</a></p>
 </div></footer>
+<script src="assets/links.js?v=6"></script><script src="assets/calendar-data.js?v=6"></script><script src="assets/dates.js?v=6"></script>
 <script>
-/* To add or change a portal, edit this list: name, description, link, icon, extra search words. */
-const floors=[
- ['Study','Classes, exams and mentoring',[
-  ['Academic Calendar','Class days, exams and holidays','calendar.html','cal','exam dates schedule holiday leave semester cae ese'],
-  ['Moodle LMS','Course material and assignments','https://lms.rajagiri.edu/login/index.php','book','notes submit homework class learning'],
-  ['Answer Sheet Portal','View answer sheets on RAISE','https://raise.rajagiri.edu/','sheet','exam marks paper results','New address'],
-  ['Mentrix','Mentoring and guidance','https://mentrix.rajagiri.edu','people','mentor']]],
- ['Attendance','Punch records and on-duty leave',[
-  ['MyPunch','Attendance punch records','https://mypunch.rajagiri.edu/login_page/?next=/','clock','present absent time'],
-  ['OD Tracker','On-duty requests and status','https://odtracker.rajagiri.edu/','badge','duty leave od attendance']]],
- ['College','Records, notices and forms',[
-  ['Fedena','Student records and fees','https://fedena.rajagiri.edu/','card','payment pay fee'],
-  ['Campus Connect','Notices and campus network','http://connect.rajagiri.edu/','signal','wifi internet news'],
-  ['Department Documents','Timetables, plans and reports','documents.html','folder','download form circular time table semester course syllabus files'],
-  ['College Site','Official Rajagiri website','https://rajagiri.edu','gate','rcss home admissions']]],
- ['RLabZ','The innovation and research lab',[
-  ['RLabZ','Innovation and research lab','https://rlabz.in/','bulb','design development training'],
-  ['RLabZ Projects','Projects built at the lab','details.html','blocks','apps work']]]
-];
-const tries=['Exams','Fees','Attendance','Assignments','Timetable'];
-const icons={
- cal:'<path d="M5 10h38v33H5zM5 20h38M15 4v10M33 4v10M14 28h5M29 28h5M14 36h5"/>',
- book:'<path d="M24 12c-5-4-12-5-19-4v28c7-1 14 0 19 4 5-4 12-5 19-4V8c-7-1-14 0-19 4zM24 12v28"/>',
- sheet:'<path d="M10 4h20l8 8v32H10zM30 4v8h8M17 24l5 5 9-10M17 36h14"/>',
- people:'<circle cx="17" cy="15" r="7"/><path d="M4 41c0-9 5-14 13-14s13 5 13 14M31 9a7 7 0 0 1 0 13M35 28c6 2 9 6 9 13"/>',
- clock:'<circle cx="24" cy="24" r="19"/><path d="M24 12v12l8 6"/>',
- badge:'<path d="M9 13h30v31H9zM19 13V4h10v9M17 36c0-5 3-7 7-7s7 2 7 7"/><circle cx="24" cy="23" r="4"/>',
- card:'<path d="M4 10h40v28H4zM4 19h40M11 30h10"/>',
- signal:'<path d="M5 19c11-11 27-11 38 0M12 27c7-7 17-7 24 0M19 35c3-3 7-3 10 0"/><circle cx="24" cy="41" r="1.5"/>',
- folder:'<path d="M4 40V9h14l5 6h21v25zM4 22h40"/>',
- gate:'<path d="M4 42h40M8 42V20M40 42V20M4 20 24 6l20 14zM18 42V30a6 6 0 0 1 12 0v12"/>',
- bulb:'<path d="M18 36c0-6-7-9-7-18a13 13 0 0 1 26 0c0 9-7 12-7 18zM19 43h10"/>',
- blocks:'<path d="M5 25h17v17H5zM26 25h17v17H26zM15 5h17v17H15z"/>'
-};
 const $=i=>document.getElementById(i);
-$('wall').innerHTML=floors.map(([t,d,r])=>`<div class="floor"><h2>${t}<span>${d}</span></h2><div class="rooms" style="--n:${r.length}">${r.map(([n,s,u,i,k,tag])=>`<a class="room" href="${u}" ${u.startsWith('http')?'target="_blank" rel="noopener"':''} data-s="${(n+' '+s+' '+k).toLowerCase()}"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${icons[i]}</svg>${tag?`<em>${tag}</em>`:''}<b>${n}</b><span>${s}</span></a>`).join('')}</div></div>`).join('');
-$('try').innerHTML=tries.map(t=>`<button type="button" aria-pressed="false">${t}</button>`).join('');
-const rooms=[...document.querySelectorAll('.room')];
-function light(){
-  const v=$('q').value.trim().toLowerCase(),w=v.split(/\s+/).filter(Boolean);let hit=[];
-  for(const r of rooms){const m=w.length&&w.every(x=>r.dataset.s.includes(x));r.classList.toggle('hit',!!m);if(m)hit.push(r)}
-  for(const r of rooms)r.classList.toggle('dim',hit.length>0&&!hit.includes(r));
-  for(const f of document.querySelectorAll('.floor'))f.classList.toggle('none',hit.length>0&&!f.querySelector('.hit'));
-  $('say').textContent=!w.length?'':hit.length===1?`${hit[0].querySelector('b').textContent}. Press Enter to open it.`:hit.length?`${hit.length} windows match.`:'Nothing matches. Try another word.';
-  for(const b of $('try').children)b.setAttribute('aria-pressed',b.textContent.toLowerCase()===v);
-  return hit;
+$('pg').innerHTML=PORTALS.map(([g,v])=>`<section><h3>${g}</h3>${v.map(([n,s,u])=>`<a ${attr(u)}><b>${n}</b><span>${s}</span></a>`).join('')}</section>`).join('');
+const t=Dates.today(),next=[...Dates.examBlocks(),...Dates.holidays()].filter(e=>e.b>=t).sort((x,y)=>x.a<y.a?-1:x.a>y.a?1:0).slice(0,7);
+$('soon').innerHTML=next.map(e=>`<tr><td><b>${Dates.span(e.a,e.b)}</b></td><td data-l="What">${esc(Dates.clean(e.l))}</td><td class="mu" data-l="Who">${Dates.who(e.ids)}</td></tr>`).join('')||'<tr><td colspan="3">No more dates are listed for this year.</td></tr>';
+const all=[...PORTALS.flatMap(g=>g[1].map(p=>[p[0],p[1],p[2],p.join(' ')])),...DOCS.flatMap(g=>g[1].map(d=>[d[0],d[1],docUrl(d),`${g[0]} ${d[0]} ${d[1]} document`]))].map(x=>[...x.slice(0,3),x[3].toLowerCase()]);
+function find(){
+  const w=$('q').value.toLowerCase().replace('time table','timetable').split(/\s+/).filter(Boolean);
+  $('res').hidden=!w.length;if(!w.length)return;
+  $('res').innerHTML=all.filter(x=>w.every(y=>x[3].includes(y))).slice(0,8).map(x=>`<a ${attr(x[2])}><b>${x[0]}</b><span>${x[1]}</span></a>`).join('')||'<p>Nothing found. Try another word.</p>';
 }
-$('q').addEventListener('input',light);
-$('q').addEventListener('keydown',e=>{if(e.key==='Enter'){const h=light();if(h.length===1)h[0].click();else h[0]?.focus()}if(e.key==='Escape'){$('q').value='';light()}});
-$('try').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('q').value=b.getAttribute('aria-pressed')==='true'?'':b.textContent;light()});
-addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
-function tick(){const d=new Date(),m=d.getMinutes();$('mh').setAttribute('transform',`rotate(${m*6} 85 126)`);$('hh').setAttribute('transform',`rotate(${d.getHours()%12*30+m/2} 85 126)`)}
-tick();setInterval(tick,5000);
+$('q').addEventListener('input',find);
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('res').querySelector('a')?.click();if(e.key==='Escape'){$('q').value='';find()}if(e.key==='ArrowDown'){e.preventDefault();$('res').querySelector('a')?.focus()}});
+document.addEventListener('click',e=>{if(!e.target.closest('.find'))$('res').hidden=true});
 </script>
 </body>
 </html>

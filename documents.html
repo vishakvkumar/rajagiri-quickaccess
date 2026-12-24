@@ -3,89 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Department documents | Rajagiri Department of Computer Science</title>
-<meta name="description" content="Timetables, semester plans and event reports of the Rajagiri Department of Computer Science, in one searchable list.">
-<meta name="theme-color" content="#00625d">
+<title>Documents | Rajagiri Department of Computer Science</title>
+<meta name="description" content="Timetables, semester plans and reports of the Rajagiri Department of Computer Science.">
+<meta name="theme-color" content="#003f3c">
 <link rel="icon" href="assets/fav.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
-<link rel="stylesheet" href="assets/site.css?v=5">
+<link rel="stylesheet" href="assets/site.css?v=6">
 <style>
-.lead{padding-block:52px 48px}.lead>p{font-size:19px;margin:16px 0 26px;max-width:36em}
-label{display:block;font-weight:600;margin-bottom:8px}
-#q{width:min(560px,100%);height:62px;border:0;border-radius:10px;padding:0 20px;font:500 19px Familjen,sans-serif;color:var(--ink);background:#fff}#q::placeholder{color:#58716f}
-.paper{background:var(--wall);min-height:50vh}#list{padding-block:40px 64px}
-.set{display:grid;grid-template-columns:280px 1fr;gap:10px 48px;padding:22px 0 34px;border-top:10px solid var(--slab)}
-.set h2{font-size:26px;line-height:1.15}.set>div p{color:var(--soft);margin-top:6px}
-.docs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.docs a{background:#fff;padding:14px 16px;min-height:84px;text-decoration:none;border-bottom:6px solid #8fbfb7;line-height:1.3;display:grid;align-content:center}
-.docs b{font-size:19px}.docs span{color:var(--soft);font-size:15px}
-.docs a:hover,.docs a:focus-visible{background:var(--lamp)}.docs a:hover span{color:var(--ink)}
-[hidden]{display:none!important}
-@media(max-width:800px){.set{grid-template-columns:1fr}.lead{padding-block:36px}}
-</style>
+.f label{display:block;font-weight:500;margin-bottom:6px}.f input{width:min(460px,100%)}
+section{margin-top:44px}section h2{margin-bottom:6px;font-size:20px}td:first-child{width:38%}td a{font-weight:600;color:var(--teal);text-underline-offset:3px}
+@media(max-width:560px){td:first-child{width:52%}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="sky">
 <header class="top in">
-  <a class="sign" href="index.html"><!-- College logo, loaded from the college website. If it cannot load, the name shows instead. --><img src="https://rajagiri.edu/images/logo.png" alt="Rajagiri College of Social Sciences (Autonomous)" width="137" height="60" onerror="this.style.display='none';this.nextElementSibling.hidden=false"><span hidden>Rajagiri College of<br>Social Sciences</span><span>Department of<br>Computer Science</span></a>
-  <nav aria-label="Main"><a href="index.html">Portals</a><a href="calendar.html">Calendar</a><a href="documents.html" aria-current="page">Documents</a><a href="details.html">Projects</a></nav>
+  <a class="id" href="index.html"><!-- College logo, loaded from the college website --><img src="https://rajagiri.edu/images/logo.png" alt="" width="137" height="60" onerror="this.hidden=true"><div><b>Department of Computer Science</b><span>Rajagiri College of Social Sciences (Autonomous)</span></div></a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="calendar.html">Calendar</a><a href="documents.html" aria-current="page">Documents</a><a href="details.html">Projects</a></nav>
 </header>
-<main id="main">
-<div class="lead in"><h1>Department documents</h1><p>Timetables, semester plans and reports. Files open on the department site with your college account.</p><label for="q">Find a document</label><input id="q" type="search" autocomplete="off" placeholder="BCA 2nd year, timetable, report"></div>
-</div>
-<div class="paper"><div class="in" id="list"></div></div>
+<div class="head"><div class="in"><div><h1>Documents</h1><p>Timetables, semester plans and reports. They open on the department site with your rajagiri.edu account.</p></div></div></div>
+<main id="main" class="in">
+<div class="f"><label for="q">Find a document</label><input id="q" type="search" autocomplete="off" placeholder="BCA 2nd year, timetable, report"></div><div id="list"></div><p id="none" role="status" hidden style="margin-top:28px">No document matches. Try another word.</p>
 </main>
 <footer><div class="in">
-  <a href="https://rlabz.in"><img src="assets/rlabz-white.png" alt="RLabZ: Design, Development, Training" width="520" height="158"></a>
-  <div><p>Files stay on the department site. Sign in there with your rajagiri.edu account to open them.</p></div>
-  <div><p>Designed by <a href="https://github.com/vishakvkumar">VV</a> and <a href="https://rlabz.in">RLabZ</a> for the Rajagiri Department of Computer Science.</p><p>College office: <a href="tel:+914842660601">+91 484 2660601</a></p><p>© 2026 RLabZ</p></div>
+  <div class="by"><a href="https://rlabz.in"><img src="assets/rlabz-navy.png" alt="RLabZ" width="520" height="158"></a><p>Built by <a href="https://rlabz.in">RLabZ</a> for the Department of Computer Science.<br>Designed by <a href="https://github.com/vishakvkumar">VV</a>.</p></div>
+  <p>College office <a href="tel:+914842660601">+91 484 2660601</a></p>
 </div></footer>
+<script src="assets/links.js?v=6"></script>
 <script>
-/* Each link opens a section of the department Google Site, which needs a college sign-in.
-   Do not add direct Google Drive links here: this page is public.
-   To add a document: title, note, page, and the section id from "Copy heading link" on the Google Site. */
-const site='https://sites.google.com/rajagiri.edu/computer-science-department/';
-const sets=[
- ['Calendar','Class days, exams and holidays',[
-  ['Academic calendar 2026-27','By class, on this site','calendar.html'],
-  ['Academic calendar 2025-26','Last year','academic-resources','q4ch4p2qe4bq']]],
- ['Timetables','Class hours by semester',[
-  ['Timetable 2025-26','Even semester','home','so0gyzofqp49'],
-  ['Timetable 2025-26','Odd semester','home','5nyax8pf328p']]],
- ['Semester plans','All classes, by semester',[
-  ['Semester plans 2026-27','Odd semester','academic-resources','rp5qwjt6ifeg'],
-  ['Semester plans 2025-26','Even semester','academic-resources','bx63erobgyde'],
-  ['Semester plans 2025-26','Odd semester','academic-resources','hoh2qmg6691t']]],
- ['Plans by class','2025-26 odd semester',[
-  ['BCA 1st year','Semester 1 plan','academic-resources','k8xrl9ds5vpm'],
-  ['BCA 2nd year','Semester 3 plan','academic-resources','h02rmdbldreo'],
-  ['BSc CS 1st year','Semester 1 plan','academic-resources','nix8fapcgpfl'],
-  ['BSc CS 2nd year','Semester 3 plan','academic-resources','7vt6hhtlfc6y'],
-  ['IMCA 1st year','Semester 1 plan','academic-resources','eh7v5a5s03oe'],
-  ['IMCA 2nd year','Semester plan','academic-resources','8qjcxzj5swhq'],
-  ['MCA 1st year','Semester 1 plan','academic-resources','79q6jrfq2y7f'],
-  ['MCA 2nd year','Semester 3 plan','academic-resources','p45ariud4s5q'],
-  ['MSc CS 1st year','Semester 1 plan','academic-resources','3v8eouez5a0q'],
-  ['MSc CS 2nd year','Semester 3 plan','academic-resources','191fza1yk4vu']]],
- ['Events and activities','Logs, reports and clubs',[
-  ['All events','Department activity log','events','ax91dg8bxn7s'],
-  ['FDP on Agentic AI','Two-day programme report','events','pa90xpbasuje'],
-  ['Conclave 2025','Report','events','odfqv67dwk76'],
-  ['Department activities','Section on the department site','department-activities'],
-  ['C Star','Section on the department site','c-star']]],
- ['Department','People and notices',[
-  ['Faculty','Section on the department site','faculty'],
-  ['Notice board','Home page of the department site','home','jrkkunur43h7']]]
-];
 const $=i=>document.getElementById(i);
-$('list').innerHTML=sets.map(([t,d,x])=>`<section class="set"><div><h2>${t}</h2><p>${d}</p></div><div class="docs">${x.map(([n,s,pg,h])=>{const own=pg.endsWith('.html');return `<a href="${own?pg:site+pg+(h?'#h.'+h:'')}" ${own?'':'target="_blank" rel="noopener"'} data-s="${(t+' '+n+' '+s).toLowerCase()}"><b>${n}</b><span>${s}</span></a>`}).join('')}</div></section>`).join('')+'<p id="none" role="status" hidden>No document matches. Try another word.</p>';
-$('q').addEventListener('input',()=>{
-  const w=$('q').value.toLowerCase().replace('time table','timetable').split(/\s+/).filter(Boolean);let n=0;
-  for(const s of document.querySelectorAll('.set')){let k=0;for(const a of s.querySelectorAll('a')){const m=w.every(x=>a.dataset.s.includes(x));a.hidden=!m;if(m)k++}s.hidden=!k;n+=k}
-  $('none').hidden=n>0;
-});
+$('list').innerHTML=DOCS.map(([g,v])=>`<section><h2>${g}</h2><table><tbody>${v.map(d=>`<tr data-s="${(g+' '+d[0]+' '+d[1]).toLowerCase()}"><td><a ${attr(docUrl(d))}>${d[0]}</a></td><td class="mu">${d[1]}</td></tr>`).join('')}</tbody></table></section>`).join('');
+$('q').addEventListener('input',()=>{const w=$('q').value.toLowerCase().replace('time table','timetable').split(/\s+/).filter(Boolean);let n=0;
+  for(const s of document.querySelectorAll('section')){let k=0;for(const r of s.querySelectorAll('tr')){r.hidden=!w.every(x=>r.dataset.s.includes(x));if(!r.hidden)k++}s.hidden=!k;n+=k}$('none').hidden=n>0});
 </script>
 </body>
 </html>

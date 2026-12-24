@@ -1,19 +1,20 @@
-# Rajagiri Quick Access
+# Department of Computer Science, Rajagiri College of Social Sciences
 
-One page of links to the portals used by the Department of Computer Science, Rajagiri College of Social Sciences. Made by RLabZ.
+Portals, academic dates and documents on one site. Built by RLabZ.
 
-- `index.html`: portal directory. To add or change a portal, edit the `floors` list near the end of the file.
+- `index.html`: portals, search, and the next exams and holidays.
+- `calendar.html`: exam comparison for every class, dates for one class, and holidays.
+- `documents.html`: links into the department Google Site, which needs a college sign-in.
 - `details.html`: RLabZ projects, read live from the project sheet.
-- `documents.html`: links into the department Google Site, which needs a college sign-in. Never add direct Drive links, since this repository is public.
-- `assets/`: styles, RLabZ logo and font. The college logo loads from rajagiri.edu.
+- `assets/links.js`: the portal and document lists. Edit this file to add or change a link. Never add direct Drive links, since this repository is public.
 
-Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves the `main` branch.
+Plain HTML, CSS and JavaScript, with no build step. GitHub Pages serves the `main` branch. After changing a file in `assets`, raise the `?v=` number where the pages load it.
 
 ## Academic calendar
 
-`calendar.html` reads `assets/calendar-data.js`. When the calendar sheet changes, download it as .xlsx and run:
+When the calendar sheet changes, download it as .xlsx and run:
 
     pip install openpyxl
     python tools/update_calendar.py "ACADEMIC CALENDAR 2026-27.xlsx"
 
-The script also lists day counts that repeat or skip. Commit the updated data file, and raise the `?v=` number on its script tag in `calendar.html`.
+The script updates `assets/calendar-data.js` and lists day counts that repeat or skip.
