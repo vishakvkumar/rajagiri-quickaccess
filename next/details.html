@@ -10,13 +10,13 @@
 <link rel="icon" href="assets/fav.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
-<link rel="stylesheet" href="assets/site.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=2">
 <style>
 summary{display:grid;grid-template-columns:1.5fr 1fr 1.4fr 150px;gap:20px;padding:16px 0;cursor:pointer;list-style:none;align-items:baseline}summary::-webkit-details-marker{display:none}
 details{border-bottom:1px solid var(--line)}summary b{font-size:22px;letter-spacing:-.02em;font-weight:600}summary span{color:var(--soft)}summary:hover b,details[open] b{color:var(--teal)}
 .sta{text-align:right}.sta.ok{color:var(--teal);font-weight:500}
 .more{padding:0 0 26px;max-width:760px}.more dl{display:grid;grid-template-columns:120px 1fr;gap:4px 16px;margin:14px 0}.more dt{color:var(--soft)}.more dd{margin:0;overflow-wrap:anywhere}.more a{color:var(--teal);font-weight:600}
-@media(max-width:760px){summary{grid-template-columns:1fr auto;gap:2px 14px}summary b,summary span:not(.sta){grid-column:1}.sta{grid-column:2;grid-row:1}}</style>
+@media(max-width:760px){summary{grid-template-columns:1fr auto;gap:2px 14px}summary b,summary span:not(.sta){grid-column:1}.sta{grid-column:2;grid-row:1}}.head .in{min-height:440px;display:grid;align-content:end;position:relative;z-index:1}.mark{position:absolute;aspect-ratio:1400/1406;width:min(500px,42vw);right:max(3vw,calc(50% - 660px));top:50%;transform:translateY(-46%)}.mark img{position:absolute;height:auto;animation:fly 1.4s cubic-bezier(.16,.8,.2,1) both}.mark img:nth-child(1){--x:-60px;--y:-160px;--r:-24deg}.mark img:nth-child(2){--x:180px;--y:-40px;--r:18deg;animation-delay:.1s}.mark img:nth-child(3){--x:80px;--y:190px;--r:-16deg;animation-delay:.2s}@keyframes fly{from{opacity:0;translate:var(--x) var(--y);rotate:var(--r);scale:.85}}@media(max-width:760px){.head .in{min-height:0;padding-top:0}.mark{position:relative;width:250px;right:auto;top:auto;transform:none;margin:32px auto 28px}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -26,7 +26,7 @@ details{border-bottom:1px solid var(--line)}summary b{font-size:22px;letter-spac
   <button class="ib" id="sb" type="button" aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16 16l5 5M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15z"/></svg></button>
   <button class="ib" id="mb" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
 </div></header>
-<div class="head"><div class="in"><h1>Built at RLabZ</h1><p>Software for the campus, made by students and staff.</p></div></div>
+<div class="head"><div class="mark" aria-hidden="true"><img src="assets/blade1.webp" alt="" style="left:0;top:0;width:71.57%"><img src="assets/blade2.webp" alt="" style="left:5.07%;top:9.89%;width:90.14%"><img src="assets/blade3.webp" alt="" style="left:12.57%;top:43.31%;width:87.43%"></div><div class="in"><h1>Built at RLabZ</h1><p>Software for the campus, made by students and staff.</p></div></div>
 <main id="main" class="in">
 <div id="list" aria-live="polite" style="border-top:1px solid var(--ink)"><p style="padding:16px 0">Loading projects…</p></div>
 <p class="mu" style="margin-top:48px;font-size:15px"><a href="https://rlabzteam.github.io/quickaccess/admin.html">Manage projects</a></p></main>
@@ -40,7 +40,7 @@ details{border-bottom:1px solid var(--line)}summary b{font-size:22px;letter-spac
   <div class="legal"><span>Designed by <a href="https://github.com/vishakvkumar">VV</a> and <a href="https://rlabz.in">RLabZ</a></span><a href="https://rajagiri.edu">rajagiri.edu</a></div>
 </div></footer>
 <dialog id="find" aria-label="Search"><div class="sf"><input id="sq" type="search" autocomplete="off" placeholder="Search portals, documents, people" aria-label="Search portals, documents, people"><button class="ib" id="sc" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><div id="sr"></div></dialog>
-<script src="assets/links.js?v=1"></script><script src="assets/people.js?v=1"></script><script src="assets/site.js?v=1"></script>
+<script src="assets/links.js?v=2"></script><script src="assets/people.js?v=2"></script><script src="assets/site.js?v=2"></script>
 <script>
 const list=document.getElementById('list'),line=(k,v)=>v&&String(v).trim()?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
 /* Sheet values are escaped so nothing typed in the sheet can run as code here. */

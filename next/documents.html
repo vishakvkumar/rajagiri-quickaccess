@@ -10,7 +10,7 @@
 <link rel="icon" href="assets/fav.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z9BTH6CB6L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-Z9BTH6CB6L');</script>
-<link rel="stylesheet" href="assets/site.css?v=1">
+<link rel="stylesheet" href="assets/site.css?v=2">
 <style>
 .f label{display:block;font-weight:500;margin-bottom:6px}.f input{width:min(460px,100%)}
 section{margin-top:44px}section h2{margin-bottom:6px;font-size:20px}td:first-child{width:38%}td a{font-weight:600;color:var(--teal);text-underline-offset:3px}
@@ -38,7 +38,7 @@ section{margin-top:44px}section h2{margin-bottom:6px;font-size:20px}td:first-chi
   <div class="legal"><span>Designed by <a href="https://github.com/vishakvkumar">VV</a> and <a href="https://rlabz.in">RLabZ</a></span><a href="https://rajagiri.edu">rajagiri.edu</a></div>
 </div></footer>
 <dialog id="find" aria-label="Search"><div class="sf"><input id="sq" type="search" autocomplete="off" placeholder="Search portals, documents, people" aria-label="Search portals, documents, people"><button class="ib" id="sc" type="button" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><div id="sr"></div></dialog>
-<script src="assets/links.js?v=1"></script><script src="assets/people.js?v=1"></script><script src="assets/site.js?v=1"></script>
+<script src="assets/links.js?v=2"></script><script src="assets/people.js?v=2"></script><script src="assets/site.js?v=2"></script>
 <script>
 const $=i=>document.getElementById(i);
 $('list').innerHTML=DOCS.map(([g,v])=>`<section><h2>${g}</h2><table><tbody>${v.map(d=>`<tr data-s="${(g+' '+d[0]+' '+d[1]).toLowerCase()}"><td><a ${attr(docUrl(d))}>${d[0]}</a></td><td class="mu">${d[1]}</td></tr>`).join('')}</tbody></table></section>`).join('');
